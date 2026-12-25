@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0-lite-4",
+  "runtime": {
+    "path": "v1.0.0-lite-4/runtime-arm64-v8a-1.0.0-lite-4.tar.gz",
+    "url": "https://raw.githubusercontent.com/themalik-g/jin-resources/main/v1.0.0-lite-4/runtime-arm64-v8a-1.0.0-lite-4.tar.gz",
+    "sha256": "3e61a5c6e2aa8b8b59764d54c9efdcc308d94e93346b5335ccaf06eeb3daa1a9",
+    "abi": "arm64-v8a",
+    "targetDir": "app/src/main/jniLibs"
+  },
+  "botBundle": {
+    "path": "v1.0.0-lite-4/bot_bundle-1.0.0-lite-4.tgz",
+    "url": "https://raw.githubusercontent.com/themalik-g/jin-resources/main/v1.0.0-lite-4/bot_bundle-1.0.0-lite-4.tgz",
+    "sha256": "7fdb4c098099454842551cb9475a2d6bcfc47d2579679f8a8412259c82db76e2",
+    "targetFile": "app/src/main/assets/bot_bundle.tgz"
+  }
+}
